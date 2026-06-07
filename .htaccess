@@ -1,0 +1,7 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# توجيه كل الروابط إلى ملف index.php
+RewriteRule ^(.*)$ index.php [QSA,L]
